@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulador Inscripción Motocross</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1>Inscripción a Carrera de Motocross</h1>
+  <form id="formularioInscripcion">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" required />
+
+    <label for="edad">Edad:</label>
+    <input type="number" id="edad" required />
+
+    <button type="submit">Inscribirse</button>
+  </form>
+
+  <section id="resultado"></section>
+  <section id="inscriptos">
+    <h2>Participantes inscriptos</h2>
+    <ul id="listaParticipantes"></ul>
+  </section>
+
+  <script src="js/simulador.js"></script>
+</body>
+</html>
